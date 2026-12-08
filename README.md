@@ -1,3 +1,5 @@
+チャッピーが頑張ってくれました
+
 ▼ 機能説明<br>
 https://junpe123.github.io/FH6_Style_Gamepad_Steering/<br>
 <br>
